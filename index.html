@@ -1,0 +1,767 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- ========================================== -->
+    <!-- ADVANCED SEO METADATA & GRAPH TAGS -->
+    <!-- ========================================== -->
+    <meta name="description" content="ZERA EDU is the leading enterprise academic infrastructure platform connecting students with verified local tutors for personalized private tuition, board exams, and specialized subjects. Find the best home tutors near you.">
+    <meta name="keywords" content="ZERA EDU, find local tutors, verified home tuition, best private tutors near me, academic marketplace, student tutor matchmaking, online tuition platform, CBSE tutors, ICSE tutors, local teaching faculty">
+    <meta name="robots" content="index, follow">
+    <meta name="author" content="ZERA EDU Platform">
+    <meta property="og:title" content="ZERA EDU | Enterprise Academic Infrastructure Platform">
+    <meta property="og:description" content="Discover verified local tutors with ZERA EDU's hyper-localized, smart matchmaking platform. Bridging academic demand with institutional-grade faculty.">
+    <meta property="og:image" content="logo.png">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary_large_image">
+    
+    <title>ZERA EDU | Enterprise Academic Infrastructure Platform & Verified Tutors</title>
+    
+    <!-- STRUCTURED DATA (JSON-LD) FOR GOOGLE SEARCH ENGINE -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "EducationalOrganization",
+      "name": "ZERA EDU",
+      "url": "https://www.zeraedu.com",
+      "logo": "https://www.zeraedu.com/logo.png",
+      "description": "ZERA EDU bridges academic demand with institutional-grade faculty assignment. Hyper-localized radius routing and real-time parametric student match scheduling.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Phase 1, IT Park, Hinjewadi - Wakad Road",
+        "addressLocality": "Pimpri-Chinchwad, Pune",
+        "addressRegion": "Maharashtra",
+        "postalCode": "411057",
+        "addressCountry": "India"
+      },
+      "sameAs": [
+        "https://www.facebook.com/zeraedu",
+        "https://www.linkedin.com/company/zeraedu"
+      ]
+    }
+    </script>
+    
+    <!-- Tailwind CSS Engine -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Lucide Vector Icon Library -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        html { scroll-behavior: smooth; }
+        .custom-scrollbar::-webkit-scrollbar { width: 6px; }
+        .custom-scrollbar::-webkit-scrollbar-track { background: #f1f5f9; }
+        .custom-scrollbar::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 4px; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans selection:bg-indigo-600 selection:text-white antialiased custom-scrollbar">
+
+    <!-- ========================================== -->
+    <!-- DIRECTORY HEADER & NAVIGATION INFRASTRUCTURE -->
+    <!-- ========================================== -->
+    <header class="sticky top-0 z-40 bg-white/80 backdrop-blur-md border-b border-slate-200/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <!-- Brand Node Identity -->
+            <a href="#" class="flex items-center gap-3 group">
+                <!-- ADDED LOGO.PNG INTEGRATION -->
+                <img src="logo.png" alt="ZERA EDU Official Logo" class="h-10 w-auto object-contain drop-shadow-sm transition-transform group-hover:scale-105" onerror="this.style.display='none'">
+                
+                <div class="p-2 bg-indigo-600 text-white rounded-xl shadow-md transition-transform group-hover:scale-105 hidden sm:block">
+                    <i data-lucide="graduation-cap" class="w-6 h-6"></i>
+                </div>
+                <div>
+                    <span class="font-black text-xl tracking-tight text-slate-900 block leading-none">ZERA EDU</span>
+                    <span class="text-[9px] font-extrabold tracking-widest text-indigo-600 uppercase mt-1 block">Next-Gen Learning</span>
+                </div>
+            </a>
+
+            <!-- Desktop Link Vectors -->
+            <nav class="hidden md:flex items-center gap-8 text-xs font-bold text-slate-600">
+                <a href="#what-is-zera" class="hover:text-indigo-600 transition-colors">What is Zera</a>
+                <a href="#why-zera" class="hover:text-indigo-600 transition-colors">Why Choose Us</a>
+                <a href="#academic-coverage" class="hover:text-indigo-600 transition-colors">Subjects</a>
+                <a href="#search-tutors" class="p-2 hover:bg-slate-50 rounded-lg">Find Tutors</a>
+                <a href="#metrics" class="hover:text-indigo-600 transition-colors">Platform Numbers</a>
+                <a href="#features" class="hover:text-indigo-600 transition-colors">Infrastructure</a>
+            </nav>
+
+            <!-- CTA Gateways -->
+            <div class="hidden md:flex items-center gap-3">
+                <a href="app.html" class="text-xs font-bold text-slate-700 hover:text-indigo-600 px-4 py-2 transition-colors">Faculty Portal</a>
+                <a href="app.html" class="bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-black px-5 py-3 rounded-xl shadow-md shadow-indigo-500/10 transition-all transform hover:-translate-y-0.5">
+                    Launch Platform Runtime
+                </a>
+            </div>
+
+            <!-- Mobile Action Menu Button -->
+            <button onclick="toggleMobileNavigationMenu()" class="md:hidden p-2 text-slate-600 hover:bg-slate-100 rounded-xl transition-colors">
+                <i data-lucide="menu" id="mobile-menu-icon" class="w-6 h-6"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Dynamic Drawer Overlay -->
+        <div id="mobile-navigation-drawer" class="hidden md:hidden border-t bg-white px-4 py-4 space-y-3 shadow-inner">
+            <nav class="flex flex-col gap-3 text-xs font-bold text-slate-600">
+                <a href="#what-is-zera" onclick="toggleMobileNavigationMenu()" class="p-2 hover:bg-slate-50 rounded-lg">What is Zera</a>
+                <a href="#why-zera" onclick="toggleMobileNavigationMenu()" class="p-2 hover:bg-slate-50 rounded-lg">Why Choose Us</a>
+                <a href="#academic-coverage" onclick="toggleMobileNavigationMenu()" class="p-2 hover:bg-slate-50 rounded-lg">Subjects</a>
+                <a href="#metrics" onclick="toggleMobileNavigationMenu()" class="p-2 hover:bg-slate-50 rounded-lg">Platform Numbers</a>
+                <a href="#features" onclick="toggleMobileNavigationMenu()" class="p-2 hover:bg-slate-50 rounded-lg">Infrastructure</a>
+            </nav>
+            <hr class="border-slate-100">
+            <div class="flex flex-col gap-2 pt-1">
+                <a href="app.html" class="text-center text-xs font-bold text-slate-700 py-2.5 rounded-lg border">Faculty Portal</a>
+                <a href="app.html" class="text-center bg-indigo-600 text-white text-xs font-black py-3 rounded-xl shadow-md">Launch Runtime</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- ========================================== -->
+    <!-- HERO VALUE DISPATCH GENERATION UNIT -->
+    <!-- ========================================== -->
+    <section class="relative bg-gradient-to-br from-slate-900 via-slate-950 to-indigo-950 text-white py-20 lg:py-32 overflow-hidden">
+        <div class="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(79,70,229,0.15),transparent_50%)]"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+            
+            <div class="space-y-6 lg:col-span-7">
+                <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-indigo-500/10 border border-indigo-500/20 text-indigo-400 text-[10px] font-extrabold tracking-widest uppercase">
+                    <i data-lucide="sparkles" class="w-3 h-3"></i> Architecture Era 2026 Live
+                </span>
+                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-black tracking-tight leading-[1.1] text-white">
+                    The Smart Marketplace for <span class="text-transparent bg-clip-text bg-gradient-to-r from-indigo-400 to-emerald-400">Verified Tutors</span>
+                </h1>
+                <p class="text-slate-400 text-sm sm:text-base max-w-xl leading-relaxed">
+                    ZERA EDU bridges academic demand with institutional-grade faculty assignment. Hyper-localized radius routing, real-time parametric student match scheduling, and instant verification nodes for K-12, competitive exams, and higher education.
+                </p>
+                <div class="flex flex-wrap gap-4 pt-2">
+                    <a href="app.html" class="bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-black px-7 py-4 rounded-xl shadow-lg shadow-indigo-600/20 transition-all transform hover:-translate-y-0.5 flex items-center gap-2">
+                        Enter Student Sandbox <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                    </a>
+                    <a href="app.html" class="bg-white/5 hover:bg-white/10 border border-white/10 text-white text-xs font-bold px-6 py-4 rounded-xl transition-all flex items-center gap-2">
+                        <i data-lucide="briefcase" class="w-4 h-4 text-emerald-400"></i> Faculty Onboarding
+                    </a>
+                </div>
+            </div>
+
+            <!-- Visual Dashboard UI Abstract Simulation Box -->
+            <div class="lg:col-span-5 bg-white/5 backdrop-blur-xs rounded-2xl border border-white/10 p-5 shadow-2xl relative space-y-4">
+                <div class="flex items-center justify-between border-b border-white/10 pb-3">
+                    <div class="flex items-center gap-2">
+                        <div class="w-3 h-3 rounded-full bg-rose-500"></div>
+                        <div class="w-3 h-3 rounded-full bg-amber-500"></div>
+                        <div class="w-3 h-3 rounded-full bg-emerald-500"></div>
+                    </div>
+                    <span class="text-[10px] font-mono text-indigo-400 font-bold tracking-tight">PLATFORM INTERFACE PREVIEW</span>
+                </div>
+                <div class="bg-slate-900 rounded-xl p-3 border border-white/5 space-y-2.5">
+                    <div class="flex justify-between items-center text-[10px] text-slate-400 font-bold">
+                        <span>Radial Filter Node</span>
+                        <span class="text-emerald-400 bg-emerald-500/10 px-2 py-0.5 rounded-full text-[9px] font-black">ACTIVE</span>
+                    </div>
+                    <div class="h-8 bg-white/5 rounded-lg flex items-center justify-between px-3 text-xs font-mono text-slate-300">
+                        <span>Set Geo Perimeter</span>
+                        <span class="text-indigo-400 font-bold">Within 4km Radius</span>
+                    </div>
+                </div>
+                <div class="bg-slate-900 rounded-xl p-3 border border-white/5 space-y-2.5">
+                    <div class="flex justify-between items-center text-[10px] text-slate-400 font-bold">
+                        <span>Integrated Media Verification Engine</span>
+                    </div>
+                    <div class="aspect-video rounded-lg bg-slate-950 flex flex-col items-center justify-center border border-white/5 text-center p-4">
+                        <i data-lucide="youtube" class="w-8 h-8 text-rose-500 animate-pulse mb-1"></i>
+                        <span class="text-[10px] font-bold text-slate-400">YouTube Demonstration Anchor</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- WHAT IS ZERA EDU SECTOR -->
+    <!-- ========================================== -->
+    <section id="what-is-zera" class="py-20 lg:py-28 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-center">
+            <div class="space-y-4">
+                <span class="text-xs font-extrabold uppercase text-indigo-600 tracking-widest block">Structural Core Matrix</span>
+                <h2 class="text-3xl sm:text-4xl font-black tracking-tight text-slate-900">
+                    What is ZERA EDU?
+                </h2>
+                <p class="text-slate-600 text-sm leading-relaxed">
+                    ZERA EDU is an integrated infrastructure system engineered to eliminate friction from private academic resourcing. Instead of manual sorting systems, our framework handles complex matchmaking profiles seamlessly to deliver the best private home tutors for your exact requirements.
+                </p>
+                <blockquote class="border-l-4 border-indigo-600 bg-indigo-50/50 p-4 rounded-r-xl text-xs font-medium text-slate-700 italic">
+                    "We do not operate as standard matching bulletin boards. ZERA EDU serves as a strict procedural gateway running verified credential validation."
+                </blockquote>
+            </div>
+
+            <!-- Core Pillars Subgrid Layout -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div class="bg-white p-5 rounded-xl border border-slate-200 shadow-xs space-y-2">
+                    <div class="p-2 bg-indigo-50 text-indigo-600 rounded-lg w-fit"><i data-lucide="sliders" class="w-5 h-5"></i></div>
+                    <h4 class="text-xs font-black text-slate-900 uppercase">Student Filters</h4>
+                    <p class="text-[11px] text-slate-500 leading-normal">Sort faculty metrics instantly by Standard, preferred timings, and locations without interface delays.</p>
+                </div>
+                <div class="bg-white p-5 rounded-xl border border-slate-200 shadow-xs space-y-2">
+                    <div class="p-2 bg-emerald-50 text-emerald-600 rounded-lg w-fit"><i data-lucide="map" class="w-5 h-5"></i></div>
+                    <h4 class="text-xs font-black text-slate-900 uppercase">Perimeter Radius Maps</h4>
+                    <p class="text-[11px] text-slate-500 leading-normal">Tutors manage execution logistics by assigning strict 3km to 10km service rings integrated via Map API.</p>
+                </div>
+                <div class="bg-white p-5 rounded-xl border border-slate-200 shadow-xs space-y-2">
+                    <div class="p-2 bg-rose-50 text-rose-600 rounded-lg w-fit"><i data-lucide="video" class="w-5 h-5"></i></div>
+                    <h4 class="text-xs font-black text-slate-900 uppercase">Video Previews</h4>
+                    <p class="text-[11px] text-slate-500 leading-normal">Students inspect verified YouTube demonstration lectures directly built into core profile models.</p>
+                </div>
+                <div class="bg-white p-5 rounded-xl border border-slate-200 shadow-xs space-y-2">
+                    <div class="p-2 bg-amber-50 text-amber-600 rounded-lg w-fit"><i data-lucide="check-square" class="w-5 h-5"></i></div>
+                    <h4 class="text-xs font-black text-slate-900 uppercase">Unified Ledgers</h4>
+                    <p class="text-[11px] text-slate-500 leading-normal">Built-in digital registers manage attendance histories alongside access to clear Subscription tier structures.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- SEO SECTION: ACADEMIC COVERAGE (SUBJECTS) -->
+    <!-- ========================================== -->
+    <section id="academic-coverage" class="bg-slate-100 py-20 lg:py-28 border-y border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
+            <div class="text-center max-w-2xl mx-auto space-y-3">
+                <span class="text-xs font-extrabold uppercase text-indigo-600 tracking-widest block">Comprehensive Domain Coverage</span>
+                <h2 class="text-3xl font-black tracking-tight text-slate-900 sm:text-4xl">Expert Tutors Across Every Curriculum</h2>
+                <p class="text-slate-600 text-xs sm:text-sm">Find highly specialized, verified local educators for all major academic boards, standardized testing frameworks, and foundational subjects.</p>
+            </div>
+
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 lg:gap-6">
+                <!-- SEO Content Block 1 -->
+                <div class="bg-white p-5 rounded-xl border border-slate-200 shadow-sm text-center space-y-3 hover:border-indigo-300 transition-colors">
+                    <div class="p-3 bg-blue-50 text-blue-600 rounded-full w-12 h-12 mx-auto flex items-center justify-center"><i data-lucide="book-open" class="w-6 h-6"></i></div>
+                    <h3 class="text-sm font-black text-slate-900 uppercase">STEM Mastery</h3>
+                    <p class="text-[11px] text-slate-500 leading-normal">Advanced private tuition for Mathematics, Physics, Chemistry, and Computer Science.</p>
+                </div>
+                <!-- SEO Content Block 2 -->
+                <div class="bg-white p-5 rounded-xl border border-slate-200 shadow-sm text-center space-y-3 hover:border-indigo-300 transition-colors">
+                    <div class="p-3 bg-purple-50 text-purple-600 rounded-full w-12 h-12 mx-auto flex items-center justify-center"><i data-lucide="globe" class="w-6 h-6"></i></div>
+                    <h3 class="text-sm font-black text-slate-900 uppercase">Board Formats</h3>
+                    <p class="text-[11px] text-slate-500 leading-normal">Dedicated faculty for CBSE, ICSE, State Boards, and international IB/IGCSE curriculums.</p>
+                </div>
+                <!-- SEO Content Block 3 -->
+                <div class="bg-white p-5 rounded-xl border border-slate-200 shadow-sm text-center space-y-3 hover:border-indigo-300 transition-colors">
+                    <div class="p-3 bg-rose-50 text-rose-600 rounded-full w-12 h-12 mx-auto flex items-center justify-center"><i data-lucide="pen-tool" class="w-6 h-6"></i></div>
+                    <h3 class="text-sm font-black text-slate-900 uppercase">Languages & Arts</h3>
+                    <p class="text-[11px] text-slate-500 leading-normal">Expert guidance in English Literature, Regional Languages, Economics, and Commerce.</p>
+                </div>
+                <!-- SEO Content Block 4 -->
+                <div class="bg-white p-5 rounded-xl border border-slate-200 shadow-sm text-center space-y-3 hover:border-indigo-300 transition-colors">
+                    <div class="p-3 bg-emerald-50 text-emerald-600 rounded-full w-12 h-12 mx-auto flex items-center justify-center"><i data-lucide="target" class="w-6 h-6"></i></div>
+                    <h3 class="text-sm font-black text-slate-900 uppercase">Test Preparation</h3>
+                    <p class="text-[11px] text-slate-500 leading-normal">Rigorous strategic coaching for competitive exams including IIT-JEE, NEET, and Olympiads.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- WHY CHOOSE ZERA EDU VALUE PROPOSITION -->
+    <!-- ========================================== -->
+    <section id="why-zera" class="bg-slate-900 text-white py-20 lg:py-28">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
+            <div class="text-center max-w-xl mx-auto space-y-3">
+                <span class="text-xs font-extrabold uppercase text-indigo-400 tracking-widest block">Differential Vector Matrix</span>
+                <h2 class="text-3xl font-black tracking-tight text-white sm:text-4xl">Why Choose Our Infrastructure?</h2>
+                <p class="text-slate-400 text-xs sm:text-sm">Engineered to eliminate manual booking confusion, opaque fees, and unverified credentials, making us the premier destination for verified private tuition.</p>
+            </div>
+
+            <!-- Process Stack Cross Comparison Table Alternative Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="bg-white/5 border border-white/10 rounded-2xl p-6 space-y-4">
+                    <div class="w-10 h-10 bg-indigo-500/10 text-indigo-400 rounded-xl flex items-center justify-center font-black text-sm">01</div>
+                    <h3 class="text-sm font-black uppercase text-white tracking-wide">Parametric Timings Optimization</h3>
+                    <p class="text-xs text-slate-400 leading-relaxed">
+                        No endless callback coordination pipelines. Students filter structural schedules across specific windows (Morning/Evening) matching instantly against actual tutor calendars.
+                    </p>
+                </div>
+                <div class="bg-white/5 border border-white/10 rounded-2xl p-6 space-y-4">
+                    <div class="w-10 h-10 bg-emerald-500/10 text-emerald-400 rounded-xl flex items-center justify-center font-black text-sm">02</div>
+                    <h3 class="text-sm font-black uppercase text-white tracking-wide">Radially Boundary Protection</h3>
+                    <p class="text-xs text-slate-400 leading-relaxed">
+                        Tutors conserve scheduling efficiency. By deploying map tracking API layers, off-site transit ranges are strictly monitored inside designated kilometer boundaries.
+                    </p>
+                </div>
+                <div class="bg-white/5 border border-white/10 rounded-2xl p-6 space-y-4">
+                    <div class="w-10 h-10 bg-rose-500/10 text-rose-400 rounded-xl flex items-center justify-center font-black text-sm">03</div>
+                    <h3 class="text-sm font-black uppercase text-white tracking-wide">Verifiable Audit Registers</h3>
+                    <p class="text-xs text-slate-400 leading-relaxed">
+                        Complete structural validation. Both teacher and student view profiles retain real-time logs tracking digital class sign-offs and billing matrices under standard statutory guidelines.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- REALTIME METRICS INDICATORS (UPDATED WITH STUDENTS/TEACHERS) -->
+    <!-- ========================================== -->
+    <section id="metrics" class="py-16 bg-white border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-8 text-center">
+                <!-- NEW: Total Students Metric -->
+                <div class="space-y-1">
+                    <div class="text-3xl lg:text-4xl font-black text-blue-600">50k+</div>
+                    <div class="text-[10px] font-bold text-slate-400 uppercase tracking-wider">Total Active Students</div>
+                </div>
+                <!-- NEW: Verified Teachers Metric -->
+                <div class="space-y-1">
+                    <div class="text-3xl lg:text-4xl font-black text-amber-500">5,400+</div>
+                    <div class="text-[10px] font-bold text-slate-400 uppercase tracking-wider">Verified Teachers</div>
+                </div>
+                <div class="space-y-1">
+                    <div class="text-3xl lg:text-4xl font-black text-slate-900">₹4.2M+</div>
+                    <div class="text-[10px] font-bold text-slate-400 uppercase tracking-wider">Processed Financial Vol</div>
+                </div>
+                <div class="space-y-1">
+                    <div class="text-3xl lg:text-4xl font-black text-indigo-600">12k+</div>
+                    <div class="text-[10px] font-bold text-slate-400 uppercase tracking-wider">Validated Records</div>
+                </div>
+                <div class="space-y-1">
+                    <div class="text-3xl lg:text-4xl font-black text-slate-900">99.4%</div>
+                    <div class="text-[10px] font-bold text-slate-400 uppercase tracking-wider">Attendance Match</div>
+                </div>
+                <div class="space-y-1">
+                    <div class="text-3xl lg:text-4xl font-black text-emerald-600">&lt; 3km</div>
+                    <div class="text-[10px] font-bold text-slate-400 uppercase tracking-wider">Average Radius Limit</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- APP FEATURES COMPONENT DEPLOYMENT PROMPT -->
+    <!-- ========================================== -->
+    <section id="features" class="py-20 lg:py-28 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
+        <div class="max-w-xl space-y-2">
+            <span class="text-xs font-extrabold uppercase text-indigo-600 tracking-widest block">System Operations Scope</span>
+            <h2 class="text-3xl font-black tracking-tight text-slate-900">Functional Architecture Components</h2>
+            <p class="text-slate-500 text-xs sm:text-sm">A unified platform environment operating synchronously across multiple interfaces to deliver the best learning experience.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-xs flex gap-4">
+                <div class="p-3 bg-indigo-50 text-indigo-600 rounded-xl h-fit"><i data-lucide="user" class="w-6 h-6"></i></div>
+                <div class="space-y-1.5">
+                    <h3 class="text-sm font-black uppercase text-slate-900 tracking-wide">Student Execution View</h3>
+                    <p class="text-xs text-slate-500 leading-relaxed">Access clean multi-parametric indexing tables. Instantly discover faculty by specific grades (Grade 10/12) and schedule constraints, tracking assigned workflows alongside direct invoice settlement gateways.</p>
+                </div>
+            </div>
+            <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-xs flex gap-4">
+                <div class="p-3 bg-emerald-50 text-emerald-600 rounded-xl h-fit"><i data-lucide="briefcase" class="w-6 h-6"></i></div>
+                <div class="space-y-1.5">
+                    <h3 class="text-sm font-black uppercase text-slate-900 tracking-wide">Faculty Operations Console</h3>
+                    <p class="text-xs text-slate-500 leading-relaxed">Configure map perimeter thresholds to prevent remote travel conflicts. Manage active availability slots, insert external portfolio video embeds, and verify customer attendance sign-offs.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ========================================== -->
+    <!-- TUTOR SEARCH & FILTER BAR -->
+    <!-- ========================================== -->
+    <section class="bg-indigo-600 text-white border-b border-indigo-700 shadow-inner py-8" id="search-bar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-lg font-black mb-4">Find Your Ideal Tutor Now</h2>
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-3">
+                <div class="relative">
+                    <i data-lucide="map-pin" class="w-5 h-5 absolute left-3 top-3.5 text-slate-400"></i>
+                    <input type="text" placeholder="Location (e.g., Wakad, Pune)" class="w-full p-3 pl-10 rounded-xl border-none text-slate-900 text-sm outline-none shadow-sm">
+                </div>
+                <select class="w-full p-3 rounded-xl border-none text-slate-900 text-sm outline-none shadow-sm">
+                    <option value="" disabled selected>Select Board</option>
+                    <option value="cbse">CBSE</option>
+                    <option value="icse">ICSE</option>
+                    <option value="state">State Board</option>
+                    <option value="ib">IB / IGCSE</option>
+                </select>
+                <select class="w-full p-3 rounded-xl border-none text-slate-900 text-sm outline-none shadow-sm">
+                    <option value="" disabled selected>Select Standard</option>
+                    <option value="primary">Grade 1 - 5</option>
+                    <option value="middle">Grade 6 - 8</option>
+                    <option value="secondary">Grade 9 - 10</option>
+                    <option value="higher">Grade 11 - 12</option>
+                </select>
+                <button class="bg-emerald-500 text-white font-black py-3 rounded-xl hover:bg-emerald-400 transition-all flex items-center justify-center gap-2 shadow-lg">
+                    <i data-lucide="search" class="w-5 h-5"></i> Find Tutors
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- MAIN INQUIRY FORM & TUTOR DIRECTORY -->
+    <!-- ========================================== -->
+    <section id="search-tutors" class="py-16 bg-slate-100 border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10">
+            
+            <!-- Left Side: Lead Capture Form -->
+            <div class="lg:col-span-4 bg-white p-6 sm:p-8 rounded-2xl border border-slate-200 shadow-sm h-fit sticky top-24">
+                <div class="mb-6">
+                    <span class="text-xs font-extrabold uppercase text-indigo-600 tracking-widest block mb-1">Get Expert Help</span>
+                    <h3 class="text-2xl font-black text-slate-900 leading-tight">Request a Callback</h3>
+                    <p class="text-xs text-slate-500 mt-2">Fill out the details below for a customized tutor match.</p>
+                </div>
+                
+                <form class="space-y-4">
+                    <div>
+                        <label class="block text-[11px] font-bold text-slate-700 mb-1">Student Name *</label>
+                        <input type="text" placeholder="Enter student's full name" class="w-full p-2.5 bg-slate-50 border border-slate-200 rounded-lg text-sm outline-none focus:border-indigo-500" required>
+                    </div>
+                    <div>
+                        <label class="block text-[11px] font-bold text-slate-700 mb-1">Parent/Guardian Name *</label>
+                        <input type="text" placeholder="Enter parent's name" class="w-full p-2.5 bg-slate-50 border border-slate-200 rounded-lg text-sm outline-none focus:border-indigo-500" required>
+                    </div>
+                    <div class="grid grid-cols-2 gap-3">
+                        <div>
+                            <label class="block text-[11px] font-bold text-slate-700 mb-1">Contact Number *</label>
+                            <input type="tel" placeholder="+91 XXXXX XXXXX" class="w-full p-2.5 bg-slate-50 border border-slate-200 rounded-lg text-sm outline-none focus:border-indigo-500" required>
+                        </div>
+                        <div>
+                            <label class="block text-[11px] font-bold text-slate-700 mb-1">Email Address</label>
+                            <input type="email" placeholder="Optional" class="w-full p-2.5 bg-slate-50 border border-slate-200 rounded-lg text-sm outline-none focus:border-indigo-500">
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-2 gap-3">
+                        <div>
+                            <label class="block text-[11px] font-bold text-slate-700 mb-1">Board</label>
+                            <select class="w-full p-2.5 bg-slate-50 border border-slate-200 rounded-lg text-sm outline-none focus:border-indigo-500">
+                                <option>CBSE</option>
+                                <option>ICSE</option>
+                                <option>State Board</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-[11px] font-bold text-slate-700 mb-1">Standard</label>
+                            <select class="w-full p-2.5 bg-slate-50 border border-slate-200 rounded-lg text-sm outline-none focus:border-indigo-500">
+                                <option>Class 1-5</option>
+                                <option>Class 6-8</option>
+                                <option>Class 9-10</option>
+                                <option>Class 11-12</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div>
+                        <label class="block text-[11px] font-bold text-slate-700 mb-1">School Name</label>
+                        <input type="text" placeholder="e.g., DPS, Pune" class="w-full p-2.5 bg-slate-50 border border-slate-200 rounded-lg text-sm outline-none focus:border-indigo-500">
+                    </div>
+                    <button type="submit" class="w-full bg-slate-900 text-white font-black py-3 rounded-xl hover:bg-indigo-600 transition-colors mt-2 shadow-md">
+                        Submit Inquiry
+                    </button>
+                </form>
+            </div>
+
+            <!-- Right Side: ALL TUTORS SHOWN WITH CONTACT INFO -->
+            <div class="lg:col-span-8 space-y-6">
+                <div class="flex items-center justify-between mb-4">
+                    <h3 class="text-2xl font-black text-slate-900">Available Local Tutors</h3>
+                    <span class="text-xs font-bold text-slate-500 bg-white px-3 py-1 rounded-full border">Showing Results</span>
+                </div>
+
+                <!-- Tutor Card 1 -->
+                <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm flex flex-col sm:flex-row gap-5 hover:border-indigo-300 transition-colors relative overflow-hidden">
+                    <div class="w-16 h-16 bg-indigo-100 rounded-full flex items-center justify-center text-indigo-600 font-black text-xl shrink-0">RK</div>
+                    <div class="flex-1">
+                        <div class="flex flex-wrap items-center justify-between gap-2 mb-1">
+                            <h4 class="text-lg font-black text-slate-900">Prof. Rajesh Kumar <i data-lucide="badge-check" class="w-4 h-4 text-emerald-500 inline"></i></h4>
+                            <span class="text-[10px] font-bold bg-slate-100 text-slate-600 px-2 py-1 rounded-md">Exp: 12 Years</span>
+                        </div>
+                        <p class="text-sm font-bold text-indigo-600 mb-2">Mathematics & Physics • CBSE/ICSE • Grade 9-12</p>
+                        
+                        <div class="flex flex-wrap items-center gap-4 text-xs text-slate-500 mb-4">
+                            <span class="flex items-center gap-1"><i data-lucide="map-pin" class="w-3 h-3 text-rose-500"></i> Wakad, Pune</span>
+                            <span class="flex items-center gap-1 font-bold text-slate-700"><i data-lucide="phone" class="w-3 h-3 text-indigo-500"></i> +91 98XXX XXXXX</span>
+                            <span class="flex items-center gap-1 font-bold text-slate-700"><i data-lucide="mail" class="w-3 h-3 text-emerald-500"></i> rajesh.k@example.com</span>
+                        </div>
+                        <div class="flex gap-2">
+                            <button class="bg-indigo-600 text-white text-xs font-bold px-4 py-2 rounded-lg hover:bg-indigo-700 transition-colors">Contact Tutor</button>
+                            <button class="border border-slate-200 text-slate-700 text-xs font-bold px-4 py-2 rounded-lg hover:bg-slate-50 transition-colors">View Profile</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tutor Card 2 -->
+                <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm flex flex-col sm:flex-row gap-5 hover:border-indigo-300 transition-colors">
+                    <div class="w-16 h-16 bg-rose-100 rounded-full flex items-center justify-center text-rose-600 font-black text-xl shrink-0">SM</div>
+                    <div class="flex-1">
+                        <div class="flex flex-wrap items-center justify-between gap-2 mb-1">
+                            <h4 class="text-lg font-black text-slate-900">Sneha Mahajan <i data-lucide="badge-check" class="w-4 h-4 text-emerald-500 inline"></i></h4>
+                            <span class="text-[10px] font-bold bg-slate-100 text-slate-600 px-2 py-1 rounded-md">Exp: 8 Years</span>
+                        </div>
+                        <p class="text-sm font-bold text-indigo-600 mb-2">Biology & Chemistry • NEET Prep • Grade 11-12</p>
+                        
+                        <div class="flex flex-wrap items-center gap-4 text-xs text-slate-500 mb-4">
+                            <span class="flex items-center gap-1"><i data-lucide="map-pin" class="w-3 h-3 text-rose-500"></i> Pimpri-Chinchwad</span>
+                            <span class="flex items-center gap-1 font-bold text-slate-700"><i data-lucide="phone" class="w-3 h-3 text-indigo-500"></i> +91 88XXX XXXXX</span>
+                            <span class="flex items-center gap-1 font-bold text-slate-700"><i data-lucide="mail" class="w-3 h-3 text-emerald-500"></i> sneha.m@example.com</span>
+                        </div>
+                        <div class="flex gap-2">
+                            <button class="bg-indigo-600 text-white text-xs font-bold px-4 py-2 rounded-lg hover:bg-indigo-700 transition-colors">Contact Tutor</button>
+                            <button class="border border-slate-200 text-slate-700 text-xs font-bold px-4 py-2 rounded-lg hover:bg-slate-50 transition-colors">View Profile</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Tutor Card 3 -->
+                <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm flex flex-col sm:flex-row gap-5 hover:border-indigo-300 transition-colors">
+                    <div class="w-16 h-16 bg-amber-100 rounded-full flex items-center justify-center text-amber-600 font-black text-xl shrink-0">AD</div>
+                    <div class="flex-1">
+                        <div class="flex flex-wrap items-center justify-between gap-2 mb-1">
+                            <h4 class="text-lg font-black text-slate-900">Amit Deshmukh <i data-lucide="badge-check" class="w-4 h-4 text-emerald-500 inline"></i></h4>
+                            <span class="text-[10px] font-bold bg-slate-100 text-slate-600 px-2 py-1 rounded-md">Exp: 5 Years</span>
+                        </div>
+                        <p class="text-sm font-bold text-indigo-600 mb-2">English & Social Studies • State Board • Grade 6-10</p>
+                        
+                        <div class="flex flex-wrap items-center gap-4 text-xs text-slate-500 mb-4">
+                            <span class="flex items-center gap-1"><i data-lucide="map-pin" class="w-3 h-3 text-rose-500"></i> Baner, Pune</span>
+                            <span class="flex items-center gap-1 font-bold text-slate-700"><i data-lucide="phone" class="w-3 h-3 text-indigo-500"></i> +91 77XXX XXXXX</span>
+                            <span class="flex items-center gap-1 font-bold text-slate-700"><i data-lucide="mail" class="w-3 h-3 text-emerald-500"></i> amit.d@example.com</span>
+                        </div>
+                        <div class="flex gap-2">
+                            <button class="bg-indigo-600 text-white text-xs font-bold px-4 py-2 rounded-lg hover:bg-indigo-700 transition-colors">Contact Tutor</button>
+                            <button class="border border-slate-200 text-slate-700 text-xs font-bold px-4 py-2 rounded-lg hover:bg-slate-50 transition-colors">View Profile</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ========================================== -->
+    <!-- SEO SECTION: FREQUENTLY ASKED QUESTIONS -->
+    <!-- ========================================== -->
+    <section id="faq-seo" class="py-20 bg-slate-50 border-t border-slate-200">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
+            <div class="text-center space-y-2">
+                <span class="text-xs font-extrabold uppercase text-indigo-600 tracking-widest block">Knowledge Base Query Console</span>
+                <h2 class="text-2xl font-black tracking-tight text-slate-900 sm:text-3xl">Frequently Asked Questions</h2>
+            </div>
+            <div class="space-y-4">
+                <div class="bg-white rounded-xl p-5 border border-slate-200 shadow-sm">
+                    <h4 class="text-sm font-black text-slate-900 flex items-center gap-2"><i data-lucide="help-circle" class="w-4 h-4 text-indigo-600"></i> How do I find the best local home tutors near me?</h4>
+                    <p class="text-[11px] text-slate-600 mt-2 leading-relaxed">ZERA EDU utilizes an advanced Perimeter Radius Map algorithm. Simply enter your location parameters, and our system will route you to institutional-grade, highly rated faculty members operating precisely within your designated geographic radius.</p>
+                </div>
+                <div class="bg-white rounded-xl p-5 border border-slate-200 shadow-sm">
+                    <h4 class="text-sm font-black text-slate-900 flex items-center gap-2"><i data-lucide="shield-check" class="w-4 h-4 text-emerald-600"></i> Are the teachers on ZERA EDU verified?</h4>
+                    <p class="text-[11px] text-slate-600 mt-2 leading-relaxed">Yes. Our platform operates as a strict procedural gateway. Every educator profile must pass our credential validation node, and many feature embedded YouTube demonstration videos so you can assess their teaching methodology before booking.</p>
+                </div>
+                <div class="bg-white rounded-xl p-5 border border-slate-200 shadow-sm">
+                    <h4 class="text-sm font-black text-slate-900 flex items-center gap-2"><i data-lucide="clock" class="w-4 h-4 text-rose-600"></i> Does ZERA EDU offer tuition for competitive exams like JEE and NEET?</h4>
+                    <p class="text-[11px] text-slate-600 mt-2 leading-relaxed">Absolutely. Our marketplace allows you to filter specifically for competitive exam coaches, board exam specialists (CBSE, ICSE, State Boards), and subject-matter experts in STEM, Commerce, and Arts curriculums.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- NEW SEO SECTION: HYPER-LOCALIZED TARGETING NODES -->
+    <!-- ========================================== -->
+    <section id="locations" class="py-16 bg-white border-t border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+            <div class="text-center space-y-2">
+                <span class="text-xs font-extrabold uppercase text-indigo-600 tracking-widest block">Geographic Operations Matrix</span>
+                <h2 class="text-2xl font-black tracking-tight text-slate-900">Explore Top Tutors By Location</h2>
+                <p class="text-slate-500 text-xs sm:text-sm">Direct navigation portals for hyper-localized academic resourcing in Maharashtra.</p>
+            </div>
+            <div class="flex flex-wrap justify-center gap-3 max-w-4xl mx-auto">
+                <a href="tutors-in-pune.html" class="px-5 py-2.5 bg-slate-50 border border-slate-200 rounded-lg text-xs font-bold text-slate-600 hover:text-indigo-600 hover:border-indigo-300 transition-colors shadow-sm">Tutors in Pune</a>
+                <a href="tutors-in-pimpri-chinchwad.html" class="px-5 py-2.5 bg-slate-50 border border-slate-200 rounded-lg text-xs font-bold text-slate-600 hover:text-indigo-600 hover:border-indigo-300 transition-colors shadow-sm">Tutors in Pimpri-Chinchwad</a>
+                <a href="tutors-in-wakad.html" class="px-5 py-2.5 bg-slate-50 border border-slate-200 rounded-lg text-xs font-bold text-slate-600 hover:text-indigo-600 hover:border-indigo-300 transition-colors shadow-sm">Tutors in Wakad</a>
+                <a href="tutors-in-hinjewadi.html" class="px-5 py-2.5 bg-slate-50 border border-slate-200 rounded-lg text-xs font-bold text-slate-600 hover:text-indigo-600 hover:border-indigo-300 transition-colors shadow-sm">Tutors in Hinjewadi</a>
+                <a href="tutors-in-baner.html" class="px-5 py-2.5 bg-slate-50 border border-slate-200 rounded-lg text-xs font-bold text-slate-600 hover:text-indigo-600 hover:border-indigo-300 transition-colors shadow-sm">Tutors in Baner</a>
+                <a href="tutors-in-kothrud.html" class="px-5 py-2.5 bg-slate-50 border border-slate-200 rounded-lg text-xs font-bold text-slate-600 hover:text-indigo-600 hover:border-indigo-300 transition-colors shadow-sm">Tutors in Kothrud</a>
+                <a href="cbse-tutors-pune.html" class="px-5 py-2.5 bg-indigo-50 border border-indigo-100 rounded-lg text-xs font-bold text-indigo-700 hover:bg-indigo-100 transition-colors shadow-sm">CBSE Tutors Pune</a>
+                <a href="icse-tutors-chinchwad.html" class="px-5 py-2.5 bg-indigo-50 border border-indigo-100 rounded-lg text-xs font-bold text-indigo-700 hover:bg-indigo-100 transition-colors shadow-sm">ICSE Tutors Chinchwad</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- CORPORATE PERSISTENT FOOTER MATRIX -->
+    <!-- ========================================== -->
+    <footer class="bg-slate-950 text-slate-400 text-xs border-t border-slate-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-16 grid grid-cols-1 md:grid-cols-12 gap-8 border-b border-slate-900">
+            
+            <div class="md:col-span-4 space-y-4">
+                <!-- FOOTER LOGO INJECTION -->
+                <img src="logo.png" alt="ZERA EDU Corporate Logo" class="h-10 w-auto object-contain brightness-0 invert opacity-90 mb-2" onerror="this.style.display='none'">
+                
+                <div class="flex items-center gap-2 text-white">
+                    <div class="p-1.5 bg-indigo-600 rounded-lg"><i data-lucide="graduation-cap" class="w-4 h-4"></i></div>
+                    <span class="font-black text-lg tracking-tight">ZERA EDU</span>
+                </div>
+                <p class="text-slate-500 leading-relaxed max-w-sm">
+                    Architecting verifiable, highly contextual, hyper-localized connection channels bridging global professional educators with matching structural academic needs. The ultimate platform to find local tutors and expert home tuition.
+                </p>
+                
+                <!-- NEW: CORPORATE ADDRESS BLOCK (PUNE / CHINCHWAD) -->
+                <div class="mt-4 p-4 bg-white/5 rounded-xl border border-white/10 max-w-sm">
+                    <h4 class="text-white font-black uppercase tracking-wider text-[11px] mb-2 flex items-center gap-2">
+                        <i data-lucide="map-pin" class="w-3 h-3 text-rose-500"></i> Corporate Headquarters
+                    </h4>
+                    <address class="not-italic text-slate-400 text-[11px] leading-relaxed">
+                        ZERA EDU Central Matrix<br>
+                        Phase 1, IT Park, Hinjewadi - Wakad Road<br>
+                        Pimpri-Chinchwad, Pune, Maharashtra 411057<br>
+                        India
+                    </address>
+                </div>
+            </div>
+
+            <div class="md:col-span-3 space-y-3">
+                <h4 class="text-white font-black uppercase tracking-wider text-[11px]">System Blueprints</h4>
+                <ul class="space-y-2 font-medium text-slate-400">
+                    <li><a href="#what-is-zera" class="hover:text-white transition-colors">Platform Definition</a></li>
+                    <li><a href="#academic-coverage" class="hover:text-white transition-colors">Academic Subjects</a></li>
+                    <li><a href="#locations" class="hover:text-white transition-colors">Service Areas & Locations</a></li>
+                    <li><a href="#metrics" class="hover:text-white transition-colors">Structural Metrics</a></li>
+                    <li><a href="app.html" class="hover:text-white transition-colors">Launch Module Runtime</a></li>
+                </ul>
+            </div>
+
+            <div class="md:col-span-5 space-y-3">
+                <h4 class="text-white font-black uppercase tracking-wider text-[11px]">Compliance & Governance Manuals</h4>
+                <p class="text-slate-500 leading-relaxed mb-1">Review operational framework policies governing automated financial clearings and scheduling agreements.</p>
+                <div class="flex flex-wrap gap-x-4 gap-y-2 font-bold text-indigo-400 text-[11px]">
+                    <button onclick="launchComplianceOverlayModal('privacy')" class="hover:underline hover:text-indigo-300">Privacy Policy Node</button>
+                    <button onclick="launchComplianceOverlayModal('terms')" class="hover:underline hover:text-indigo-300">Terms & Conditions</button>
+                    <button onclick="launchComplianceOverlayModal('refund')" class="hover:underline hover:text-indigo-300">Statutory Refund Guidelines</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex flex-col sm:flex-row justify-between items-center text-slate-600 font-medium gap-4">
+            <p>© 2026 ZERA EDU Platform Matrix Infrastructure. All rights reserved across international nodes.</p>
+            <p class="font-mono text-[10px]">LOC: CENTRAL ROUTING CORE // SYSTEM STATE SECURE</p>
+        </div>
+    </footer>
+
+    <!-- ========================================== -->
+    <!-- COMPLIANCE INFRASTRUCTURE MODAL OVERLAY -->
+    <!-- ========================================== -->
+    <div id="compliance-overlay-modal" class="fixed inset-0 bg-slate-950/80 backdrop-blur-xs hidden items-center justify-center p-4 z-50 animate-fade-in">
+        <div class="bg-white rounded-2xl w-full max-w-2xl p-6 lg:p-8 shadow-2xl relative border border-slate-200 flex flex-col max-h-[85vh]">
+            <!-- Close Toggle Trigger -->
+            <button onclick="dismissComplianceOverlayModal()" class="absolute right-4 top-4 text-slate-400 hover:text-slate-600 p-1.5 bg-slate-50 border rounded-lg transition-colors">
+                <i data-lucide="x" class="w-4 h-4"></i>
+            </button>
+
+            <!-- Dynamic Header Node Target -->
+            <div class="border-b pb-4 mb-4 flex items-center gap-2 text-slate-900">
+                <div class="p-1.5 bg-slate-100 text-indigo-600 rounded-lg" id="compliance-modal-icon-container">
+                    <i data-lucide="shield" class="w-5 h-5"></i>
+                </div>
+                <h3 id="compliance-modal-title" class="text-lg font-black tracking-tight text-slate-900">Compliance Document</h3>
+            </div>
+
+            <!-- Dynamic Document Text Anchor Scroll Chamber -->
+            <div id="compliance-modal-body" class="overflow-y-auto custom-scrollbar text-xs leading-relaxed text-slate-600 space-y-4 pr-2 font-medium">
+                <!-- Injected via JavaScript Engine -->
+            </div>
+
+            <!-- Base Footer Operations Matrix -->
+            <div class="border-t pt-4 mt-4 flex justify-end">
+                <button onclick="dismissComplianceOverlayModal()" class="bg-slate-900 hover:bg-slate-800 text-white font-bold text-xs py-2.5 px-6 rounded-xl transition-colors shadow-sm">
+                    Acknowledge Documentation Parameters
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ========================================== -->
+    <!-- OPERATION CONTROL SCRIPT LOGIC HUB  -->
+    <!-- ========================================== -->
+    <script>
+        // STATIC SYSTEM DATA ARCHIVE MAPPINGS FOR COMPLIANCE MANIFESTS
+        const complianceDocumentDatabase = {
+            privacy: {
+                title: "Privacy Data Governance & Architecture Directive",
+                icon: "shield",
+                content: `
+                    <p class="font-bold text-slate-900">1. Data Architecture Scope & Ingestion Layers</p>
+                    <p>ZERA EDU captures user parameters exclusively dedicated to facilitating secure connection routing. This encompasses profile names, verified email targets, billing configurations, geographical coordinate approximations for Map API radii, and embedded streaming references.</p>
+                    
+                    <p class="font-bold text-slate-900">2. Processing Legitimacy Nodes</p>
+                    <p>Geolocational coordinate tracking values are used to maintain teacher-configured kilometer operational bounds (such as 3km/5km boundaries). This processing prevents out-of-bounds programmatic scheduling assignments.</p>
+                    
+                    <p class="font-bold text-slate-900">3. Ledger Retention Parameters</p>
+                    <p>Attendance matrix verifications and accounting log data are immutable elements retained securely within system clusters to support downstream calculation auditing and compliance verification.</p>
+                `
+            },
+            terms: {
+                title: "Terms of Structural Infrastructure Service Execution",
+                icon: "file-text",
+                content: `
+                    <p class="font-bold text-slate-900">1. Scope of Marketplace Interface</p>
+                    <p>ZERA EDU operates the technical software frameworks mapping schedules, calendar items, and radial coordinates. Booking a specific slot creates a direct allocation binding agreement between the student and target faculty node.</p>
+                    
+                    <p class="font-bold text-slate-900">2. Geolocation Radius Constraints</p>
+                    <p>Faculty users setting physical radius boundaries certify operational compliance within that designated range. Students booking physical sessions outside a teacher's stated perimeter remain subject to instant platform adjustment actions.</p>
+                    
+                    <p class="font-bold text-slate-900">3. Verification System Warranties</p>
+                    <p>Demonstration lecture links pointing to external YouTube platforms are uploaded by independent providers. ZERA EDU reviews onboarding records but does not guarantee outside content updates.</p>
+                `
+            },
+            refund: {
+                title: "Statutory Refund & Settlement Allocation Policy Matrix",
+                icon: "refresh-cw",
+                content: `
+                    <p class="font-bold text-slate-900">1. General Cleared Escrow Forfeiture</p>
+                    <p>When an enrollment schedule booking is completed through our system, transaction fees are automatically distributed according to the user's active tier status (e.g., standard platform commission models or Academic Pro nodes).</p>
+                    
+                    <p class="font-bold text-slate-900">2. Cancellation Perimeter Safeguards</p>
+                    <p>Cancellations initiated within less than 24 hours of a booked session window remain subject to variable platform retention adjustments. This ensures fair scheduling protection for reserved tutor hours.</p>
+                    
+                    <p class="font-bold text-slate-900">3. Attendance Dispute Processing</p>
+                    <p>If a session is unfulfilled or a conflict arises, matching records from the unified digital register are audited against system logs. Verified missing sessions trigger an automated return of platform credits to the user's balance.</p>
+                `
+            }
+        };
+
+        // UI INTERFACE CONTROLLER INTERACTION METHODS
+        function toggleMobileNavigationMenu() {
+            const drawer = document.getElementById('mobile-navigation-drawer');
+            const icon = document.getElementById('mobile-menu-icon');
+            const isOpen = !drawer.classList.contains('hidden');
+            
+            if(isOpen) {
+                drawer.classList.add('hidden');
+                icon.setAttribute('data-lucide', 'menu');
+            } else {
+                drawer.classList.remove('hidden');
+                icon.setAttribute('data-lucide', 'x');
+            }
+            lucide.createIcons();
+        }
+
+        function launchComplianceOverlayModal(documentKey) {
+            const doc = complianceDocumentDatabase[documentKey];
+            if(!doc) return;
+
+            document.getElementById('compliance-modal-title').innerText = doc.title;
+            document.getElementById('compliance-modal-body').innerHTML = doc.content;
+            document.getElementById('compliance-modal-icon-container').innerHTML = `<i data-lucide="${doc.icon}" class="w-5 h-5"></i>`;
+            
+            const modal = document.getElementById('compliance-overlay-modal');
+            modal.classList.replace('hidden', 'flex');
+            
+            lucide.createIcons();
+        }
+
+        function dismissComplianceOverlayModal() {
+            const modal = document.getElementById('compliance-overlay-modal');
+            modal.classList.replace('flex', 'hidden');
+        }
+
+        // Initialize Vector Engines on Dom Render
+        document.addEventListener("DOMContentLoaded", () => {
+            lucide.createIcons();
+        });
+    </script>
+</body>
+</html>
